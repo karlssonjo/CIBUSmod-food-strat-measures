@@ -1,0 +1,16 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+.vscode
+.venv*
+
+# Jupyter notebook
+.ipynb_checkpoints/
+
+# Excel temp files
+~$*
+
+# Model output
+output/*
+
+
